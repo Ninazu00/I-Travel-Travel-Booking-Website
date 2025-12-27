@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Culture Site</title>
+  <link rel="icon" type="image/jpg" href="images/blob2.jpg">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="culture_site.js"></script>
+</head>
+<body>
+  <div class = "navbar">
+    <header>
+      <div style="display: flex; padding: 25px; justify-content: space-between;">
+      <h1 style="text-align: left;">I-Travel</h1>
+      <div style="display: flex; justify-content: space-between;">
+        <a href="register.html"
+          style="border: 1px white solid; color: white; text-decoration: none; padding: 10px 20px; cursor: pointer;">Register</a>
+        &nbsp;&nbsp; <a href="login.html"
+          style=" border: 1px white solid;  color: white; text-decoration: none; padding: 10px 20px; cursor: pointer;">Login</a>
+      </div>
+      </div>
+    </header>
+    <hr style="height: 2px;color:white;background-color:white">
+    <nav class ="navbar">
+      <ul>
+        <li><a href ="index.html">Home</a></li>
+        <li><a href ="culture_sites.html" style ="background-color:  #090326;">Cultural Sites</a></li>
+        <li><a href ="hotels.html">Hotels</a></li>
+        <li><a href ="art.html">Art</a></li>
+        <li><a href ="sports.html">Sport</a></li>
+        <li><a href ="flights.html">Flights</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class = "breadcrumbs">
+    <hr style="height: 2px;color:white;background-color:white">
+    <h4 style ="background-color:#0f0542;padding: 20px;color:white;display:inline-block;"><a href ="index.html">Home</a> > <a class = "anchor" href = "culture_sites.html">Cultural sites </a> > Culture Site booking</h4>
+  </div>
+  <div>
+    <div class = "culture_site">
+      <div class = "culture_site_text_container">
+        <h1 id = "culture_site_name">Lorem Ipsum</h1>
+        <p id = "culture_site_desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer condimentum euismod felis eu hendrerit. Aliquam eget libero pulvinar, porttitor elit vel, eleifend eros. Aliquam erat volutpat. Vivamus libero dui, elementum vitae ligula sit amet, tempus blandit metus. Maecenas laoreet ligula sed odio lobortis, sagittis condimentum risus molestie. Vestibulum in consequat diam, id convallis massa. Etiam scelerisque nulla a felis faucibus sagittis. Nam dignissim metus at porttitor egestas. Vivamus id dapibus mauris, eleifend fringilla sem. Sed consectetur tortor arcu, non vehicula mauris fermentum at. Donec id congue odio. Etiam arcu dui, lobortis eget ipsum quis, cursus pharetra risus. Maecenas id ligula arcu. Integer vel arcu id elit fringilla faucibus. Donec pharetra dapibus mattis.</p>
+        <table class = "csite_opening_hours">
+          <caption>Opening Hours</caption>
+          <tr>
+            <th>Days</th>
+            <th>Opening Hours</th>
+          </tr>
+          <tr>
+            <td> Sunday > Thursday</td>
+            <td id = "row1"> 0:00 > 0:00</td>
+          </tr>
+          <tr>
+            <td> Friday > Saturday </td>
+            <td id = "row2"> 0:00 > 0:00 </td>
+          </tr>
+        </table>
+        <div class = "csite_ticket_prices">
+          <table class = "csite_opening_hours">
+            <caption>Ticket Prices</caption>
+            <tr>
+              <td>For Egyptians</td>
+              <td  id = "row3"> 0 L.E.</td>
+            </tr>
+            <tr>
+              <td>For Foreigners</td>
+              <td id = "row4">0 L.E. </td>
+            </tr>
+          </table>
+        </div>
+      </div>
+      <div class = "culture_site_img_container">
+        <img id = "csite_img" src = "images/Image_placeholder.png" alt ="Image placeholder">
+        <div class = "csite_form_container">
+        <form action="payment.html" method="post">
+          <label for = "date">Date </label>
+          <input id = "date" type="date" name="date" min="2024-04-25">
+          <br>
+          <label for = "ticket_quantity">Number of Tickets</label>
+          <input id = "ticket_quantity" type="number" name="ticket_quantity" min="1" max="99" value = "1">
+          <input class = "formsubmit" type = "submit" style = "margin-top:4%;">
+        </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <p>Copyright © 2024 I-Travel™. All Rights Reserved.<br>
+    <a href="mailto:support@I-Travel.com">support@I-Travel.com</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Art</title>
+  <link rel="icon" type="image/jpg" href="images/blob2.jpg">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="art_booking.js"></script>
+</head>
+<body>
+  <div class="navbar">
+    <header>
+      <div style="display: flex; padding: 25px; justify-content: space-between;">
+      <h1 style="text-align: left;">I-Travel</h1>
+      <div style="display: flex; justify-content: space-between;">
+        <a href="register.html"
+          style="border: 1px white solid; color: white; text-decoration: none; padding: 10px 20px; cursor: pointer;">Register</a>
+        &nbsp;&nbsp; <a href="login.html"
+          style=" border: 1px white solid;  color: white; text-decoration: none; padding: 10px 20px; cursor: pointer;">Login</a>
+      </div>
+      </div>
+    </header>
+    <hr style="height: 2px;color:white;background-color:white">
+    <nav class ="navbar">
+      <ul>
+        <li><a href ="index.html">Home</a></li>
+        <li><a href="culture_sites.html">Cultural Sites</a></li>
+        <li><a href ="hotels.html">Hotels</a></li>
+        <li><a href="art.html" style="background-color: #090326;">Art</a></li>
+        <li><a href ="sports.html">Sport</a></li>
+        <li><a href ="flights.html">Flights</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="breadcrumbs">
+    <hr style="height: 2px;color:white;background-color:white">
+    <h4 style="background-color:#0f0542;padding: 20px;color:white;display:inline-block;"><a href="index.html">Home</a> > <a class="anchor" href="art.html">Art </a> > Art Event booking</h4>
+  </div>
+  <hr style="height: 2px;color:white;background-color:white">
+
+  <div class="art-event-details">
+    <div class="book-art-event">
+      <img src="images/hieroglyphics_workshop.jpg" alt="Book Art Event 1">
+      <h2>Decipher Ancient Secrets: Hieroglyphics Workshop</h2>
+      <p>Delve into the captivating world of ancient Egypt in our hands-on hieroglyphics workshop! Join us for an
+        immersive experience where you'll uncover the fascinating writing system that adorned the walls of temples and
+        tombs. Gain insights into the symbolic language of pharaohs and priests, and try your hand at deciphering these
+        ancient characters. Perfect for families, history buffs, and anyone intrigued by the enigmatic civilization of
+        Egypt. Don't miss this chance to explore a unique aspect of ancient culture!
+      </p>
+
+      <div class="booking-info">
+        <p><strong>Date:</strong> 25th May 2024</p>
+        <p><strong>Time:</strong> 10:00 AM</p>
+        <p><strong>Price:</strong> $25 (per person)</p>
+        <p><strong>Availability:</strong> Limited Spots Available</p>
+        <form action="payment.html" method="post">
+          <label for="date">Date </label>
+          <input id="date" type="date" name="date" min="2024-04-25">
+          <br>
+          <label for="ticket_quantity">Number of Tickets</label>
+          <input id="ticket_quantity" type="number" name="ticket_quantity" min="1" max="99" value="1">
+          <input type="hidden" id="art_event_id" name="art_event_id" value="1">
+          <input type="hidden" id="art_event_name" name="art_event_name" value="Decipher Ancient Secrets: Hieroglyphics Workshop">
+          <input class="formsubmit" type="submit" style="margin-top:4%;">
+        </form>
+      </div>
+    </div>
+
+    
+    <div class="book-art-event">
+      <img src="images/pharaonic_boat_exhibition.jpg" alt="Book Art Event 2">
+      <h2>Secrets of the Pharaoh's Boat: Unveiling a Hidden Wonder</h2>
+      <p>Step back in time and marvel at the magnificence of ancient Egypt at the "Secrets of the Pharaoh's Boat"
+        exhibition. This extraordinary showcase unveils a newly discovered funerary boat, providing a window into the
+        intricate burial rituals of pharaohs, allowing visitors to delve into the depths of ancient history and culture.
+      </p>
+      
+      <div class="booking-info">
+        <p><strong>Date:</strong> 30th May 2024</p>
+        <p><strong>Time:</strong> 2:00 PM</p>
+        <p><strong>Price:</strong> $30 (per person)</p>
+        <p><strong>Availability:</strong> Plenty of Space</p>
+        <form action="payment.html" method="post">
+          <label for="date">Date </label>
+          <input id="date" type="date" name="date" min="2024-04-25">
+          <br>
+          <label for="ticket_quantity">Number of Tickets</label>
+          <input id="ticket_quantity" type="number" name="ticket_quantity" min="1" max="99" value="1">
+          <input type="hidden" id="art_event_id" name="art_event_id" value="2">
+          <input type="hidden" id="art_event_name" name="art_event_name" value="Secrets of the Pharaoh's Boat: Unveiling a Hidden Wonder">
+          <input class="formsubmit" type="submit" style="margin-top:4%;">
+        </form>
+      </div>
+    </div>
+
+  
+    <div class="book-art-event">
+      <img src="images/mummy_portrait_painting.jpg" alt="Book Art Event 3">
+      <h2>Master the Art of Egyptian Mummy Portraiture</h2>
+      <p>Unleash your inner Egyptian artist by diving into the world of mummy portrait painting in this captivating
+        masterclass. Explore the techniques, colors, symbolism, and materials used by ancient Egyptians to create these
+        enduring works of art. All skill levels are welcome to participate in this insightful journey into the artistry
+        of ancient Egypt.
+      </p>
+      
+      <div class="booking-info">
+        <p><strong>Date:</strong> 5th June 2024</p>
+        <p><strong>Time:</strong> 11:00 AM</p>
+        <p><strong>Price:</strong> $35 (per person)</p>
+        <p><strong>Availability:</strong> Limited Spots Available</p>
+        <form action="payment.html" method="post">
+          <label for="date">Date </label>
+          <input id="date" type="date" name="date" min="2024-04-25">
+          <br>
+          <label for="ticket_quantity">Number of Tickets</label>
+          <input id="ticket_quantity" type="number" name="ticket_quantity" min="1" max="99" value="1">
+          <input type="hidden" id="art_event_id" name="art_event_id" value="3">
+          <input type="hidden" id="art_event_name" name="art_event_name" value="Master the Art of Egyptian Mummy Portraiture">
+          <input class="formsubmit" type="submit" style="margin-top:4%;">
+        </form>
+      </div>
+    </div>
+
+    
+    <div class="book-art-event">
+      <img src="images/cartouche_jewelry_workshop.jpg" alt="Book Art Event 4">
+      <h2>Design Your Own Cartouche: A Personalized Egyptian Experience</h2>
+      <p>Immerse yourself in the art of ancient Egypt as you craft your personalized cartouche in our hands-on
+        jewelry-making workshop. Discover the significance of these nameplates and adorn yours with hieroglyphs that
+        spell out your name. This one-of-a-kind experience offers a blend of history and creativity, making it a
+        memorable souvenir or a thoughtful gift for someone special. Join us and create your own piece of ancient
+        Egyptian-inspired jewelry!
+      </p>
+      
+      <div class="booking-info">
+        <p><strong>Date:</strong> 10th June 2024</p>
+        <p><strong>Time:</strong> 3:00 PM</p>
+        <p><strong>Price:</strong> $20 (per person)</p>
+        <p><strong>Availability:</strong> Plenty of Space</p>
+        <form action="payment.html" method="post">
+          <label for="date">Date </label>
+          <input id="date" type="date" name="date" min="2024-04-25">
+          <br>
+          <label for="ticket_quantity">Number of Tickets</label>
+          <input id="ticket_quantity" type="number" name="ticket_quantity" min="1" max="99" value="1">
+          <input type="hidden" id="art_event_id" name="art_event_id" value="4">
+          <input type="hidden" id="art_event_name" name="art_event_name" value="Design Your Own Cartouche: A Personalized Egyptian Experience">
+          <input class="formsubmit" type="submit" style="margin-top:4%;">
+        </form>
+      </div>
+    </div>
+
+    
+    <div class="book-art-event">
+      <img src="images/egyptian_textile_weaving.jpg" alt="Book Art Event 5">
+      <h2>Experience the Art of Egyptian Textile Weaving</h2>
+      <p>Step back in time and observe the ancient practice of Egyptian textile weaving. Delve into the traditional
+        techniques and materials used to produce vivid tapestries, garments, and burial cloths. This demonstration
+        offers a glimpse into the craftsmanship and artistry of ancient Egypt.
+      </p>
+     
+      <div class="booking-info">
+        <p><strong>Date:</strong> 15th June 2024</p>
+        <p><strong>Time:</strong> 4:00 PM</p>
+        <p><strong>Price:</strong> $15 (per person)</p>
+        <p><strong>Availability:</strong> Plenty of Space</p>
+        <form action="payment.html" method="post">
+          <label for="date">Date </label>
+          <input id="date" type="date" name="date" min="2024-04-25">
+          <br>
+          <label for="ticket_quantity">Number of Tickets</label>
+          <input id="ticket_quantity" type="number" name="ticket_quantity" min="1" max="99" value="1">
+          <input type="hidden" id="art_event_id" name="art_event_id" value="5">
+          <input type="hidden" id="art_event_name" name="art_event_name" value="Experience the Art of Egyptian Textile Weaving">
+          <input class="formsubmit" type="submit" style="margin-top:4%;">
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p style="float: left;">Copyright © 2024 I-Travel™. All Rights Reserved.
+      <br><a href="mailto:support@I-Travel.com">support@I-Travel.com</a>
+    </p>
+  </footer>
+
+  
+</body>
+
+</html>

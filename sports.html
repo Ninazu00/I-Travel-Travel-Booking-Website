@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/jpg" href="images/blob2.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="sports.js"></script>
+  <title>Sports</title>
+</head>
+
+<body>
+
+  <header class="flights_header">
+    <div style="display: flex; padding: 0px; justify-content: space-between;">
+      <h1 style="text-align: left;">I-Travel</h1>
+      <div style="display: flex; justify-content: space-between;">
+        <a href="register.html"
+          style="border: 1px white solid; color: white; text-decoration: none; padding: 10px 20px; cursor: pointer;">Register</a>
+        &nbsp;&nbsp; <a href="login.html"
+          style=" border: 1px white solid;  color: white; text-decoration: none; padding: 10px 20px; cursor: pointer;">Login</a>
+      </div>
+    </div>
+  </header>
+  <hr style="height: 2px;color:white;background-color:white">
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="culture_sites.html">Cultural Sites</a></li>
+      <li><a href="hotels.html">Hotels</a></li>
+      <li><a href="art.html">Art</a></li>
+      <li><a href="sports.html" style="background-color:  #090326;">Sport</a></li>
+      <li><a href="flights.html">Flights</a></li>
+    </ul>
+  </nav>
+  <div class="sidenav">
+
+
+    <h2 style="color: white;">Event Details</h2>
+
+
+    <div id="mySidenav" class="sidenav">
+
+      <div class="option">
+        
+          <a href="schdule.html" style="color: black;">Schudle</a>
+        
+      </div>
+
+
+      <hr>
+
+      <div class="form">
+        <label for="duration">Enter desired duration:</label>
+        <input type="time" id="duration" name="duration">
+      </div>
+      <hr>
+      <div class="form">
+
+        <label for="tickets">Number of tickets:</label>
+        <input type="range" id="tickets" name="range" min="1" max="10" step="1" value="0">
+        <div class="box"></div>
+        <div class="form">
+          <hr>
+          <label for="number"> budget </label>
+          <input type="number" id="number" min="100" max="400" placeholder="buget of tickets" step="100">
+        </div>
+
+
+      </div>
+      <div class="line-r">
+
+        <a href="sports.html" class="btn">submit</a>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="sports-category">
+    <div class="sports-pose">
+      <div class="category-list">
+        <dl class="culture-sites-list">
+          <dt>
+            <p class='category-list_h1'>El Ahly vs El Zamlek</p><a href="payment.html"
+              class="category-list-ticket-button">Book Tickets</a>
+          </dt>
+          <dd><img src='images/ahlyvszam.png ' class="culture-site-image" alt="football match">
+            <p>The Egyptian Classico<br>elshams stadium <br>Price: 200$<br> Date:3/7 <br>Time:12:00</p>
+          </dd>
+          <dt>
+            <p class='category-list_h1'>Pyramids vs EL Ethad</p><a href="payment.html"
+              class="category-list-ticket-button">Book Tickets</a>
+          </dt>
+          <dd><img src='images/prymvsethad.png' class="culture-site-image" alt="football match">
+            <p>match in semifinal of African tornument <br>ELtetsh staduim<br>Price: 200$<br> Date:3/7 <br>Time:12:00
+            </p>
+          </dd>
+          <dt>
+            <p class='category-list_h1'>EL Zamlek vs Smoha</p><a href="payment.html"
+              class="category-list-ticket-button">Book Tickets</a>
+          </dt>
+          <dd><img src='images/zamvsesma.png' class="culture-site-image" alt="football match">
+            <p><br>elgona stadium <br> Price: 200$<br> Date:3/7 <br>Time:12:00</p>
+          </dd>
+        </dl>
+      </div>
+
+      <footer>
+        <p style="float: left;">Copyright © 2024 I-Travel™. All Rights Reserved.<br>
+          <a href="mailto:support@I-Travel.com">support@I-Travel.com</a>
+        </p>
+      </footer>
+    </div>
+  </div>
+</body>
+
+</html>

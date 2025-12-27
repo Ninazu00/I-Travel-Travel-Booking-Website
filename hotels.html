@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotels</title>
+  <link rel="icon" type="image/jpg" href="images/blob2.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="hotels.js"></script>
+</head>
+
+<body>
+
+  <div class="navbar">
+    <header>
+      <div style="display: flex; padding:  0 px; justify-content: space-between;">
+        <h1 style="text-align: left;">I-Travel</h1>
+        <div style="display: flex; justify-content: space-between;">
+          <a href="register.html"
+            style="border: 1px white solid; color: white; text-decoration: none; padding: 10px 20px; cursor: pointer;">Register</a>
+          &nbsp;&nbsp; <a href="login.html"
+            style=" border: 1px white solid;  color: white; text-decoration: none; padding: 10px 20px; cursor: pointer;">Login</a>
+        </div>
+      </div>
+    </header>
+    <hr style="height: 2px;color:white;background-color:white">
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="culture_sites.html">cultural sites</a></li>
+        <li><a href="hotels.html" style="background-color:  #090326;">Hotels</a></li>
+        <li><a href="art.html">Art</a></li>
+        <li><a href="sports.html">Sport</a></li>
+        <li><a href="flights.html">Flights</a></li>
+      </ul>
+    </nav>
+  </div>
+  <hr style="height: 2px;color:white;background-color:white">
+  <h1 style="background-color:#0f0542;padding: 20px;color:white;">Hotels</h1>
+  <main class="main">
+
+    <div class="hotel">
+
+      <img src="images/grand.jpeg" alt="Grand Nile Tower" onclick="showFullImage(0,0)">
+
+      <div class="hotel-details">
+        <h2>Grand Nile Tower</h2>
+        <p>Cairo, Egypt</p>
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>Grand room with Nile view</p>
+        <p>Beds: 1 double or 2 twins</p>
+        <br>
+        <button onclick="window.location.href='rooms.html'">Start booking</button>
+        <div class="price">12000Egp</div>
+      </div>
+    </div>
+
+    <div class="hotel">
+
+      <img src="images/Hilton.jpeg" alt="Hilton Hotel" onclick="showFullImage(1,0)">
+
+      <div class="hotel-details">
+        <h2>Hilton Hurghada Plaza</h2>
+        <p>Sahl Hasheesh, Hurghada</p>
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p>1.7 Km away from center</p>
+        <p>Beds: King room (1 large double bed)</p>
+        <br>
+        <button onclick="window.location.href='rooms.html'">Start booking</button>
+        <div class="price">15000Egp</div>
+      </div>
+    </div>
+
+    <div class="hotel">
+
+      <img src="images/Sunrise.jpeg" alt="Sunrise Holidays Resort" onclick="showFullImage(2,0)">
+
+      <div class="hotel-details">
+        <h2>Sunrise Holiday Resort</h2>
+        <p>Al Mamsha el Seyahi, Hurghada</p>
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;</div>
+        <p>6.5 Km away from center</p>
+        <p>Beds: Multiple bed types</p>
+        <br>
+        <button onclick="window.location.href='rooms.html'">Start booking</button>
+        <div class="price">10000Egp</div>
+      </div>
+    </div>
+
+    <div class="hotel">
+
+      <img src="images/pickalbatros.jpg" alt="Pickalbatros Hotel" onclick="showFullImage(3,0)">
+
+      <div class="hotel-details">
+        <h2>Pickalbatros Aqua Blu</h2>
+        <p>EL Hadaba, Sharm El Sheikh</p>
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;</div>
+        <p>7 Km from the center</p>
+        <p>Beds: Multiple bed types</p>
+        <br>
+        <button onclick="window.location.href='rooms.html'">Start booking</button>
+        <div class="price">8000Egp</div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>Copyright © 2024 I-Travel™. All Rights Reserved.<br>
+      <a href="mailto:support@I-Travel.com">support@I-Travel.com</a>
+    </p>
+  </footer>
+
+
+  <div class="full-image-overlay" onclick="closeFullImage()">
+    <span class="close-full-image">&times;</span>
+    <img class="full-image" id="fullImage" src="">
+    <button onclick="prevImage(event)">Previous</button>
+    <button onclick="nextImage(event)">Next</button>
+  </div>
+
+
+
+</body>
+
+</html>

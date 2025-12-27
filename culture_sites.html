@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cultural Sites</title>
+  <link rel="icon" type="image/jpg" href="images/blob2.jpg">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="culture_sites_filter.js"></script>
+</head>
+<body>
+  <div class="navbar">
+    <header>
+    <div style="display: flex; padding: 0%; justify-content: space-between;">
+    <h1 style="text-align: left;">I-Travel</h1>
+    <div style="display: flex; justify-content: space-between;">
+      <a href="register.html"
+        style="border: 1px white solid; color: white; text-decoration: none; padding: 10px 20px; cursor: pointer;">Register</a>
+      &nbsp;&nbsp; <a href="login.html"
+        style=" border: 1px white solid;  color: white; text-decoration: none; padding: 10px 20px; cursor: pointer;">Login</a>
+    </div>
+    </div>
+   </header>
+  <hr style="height: 2px;color:white;background-color:white">
+    <nav class ="navbar">
+      <ul>
+        <li><a href ="index.html">Home</a></li>
+        <li><a href ="culture_sites.html" style ="background-color:  #090326;">Cultural Sites</a></li>
+        <li><a href ="hotels.html">Hotels</a></li>
+        <li><a href ="art.html">Art</a></li>
+        <li><a href ="sports.html">Sport</a></li>
+        <li><a href ="flights.html">Flights</a></li>
+      </ul>
+    </nav>
+  </div>
+  <hr style="height: 2px;color:white;background-color:white">
+  <h1 style ="background-color:#0f0542;padding: 20px;color:white;">Cities</h1>
+  <div class ="cities-section">
+    <ul class="fltr-btn">
+      <li data-filter = "All"><a href = "#" data-filter = "All"> <img src='images/All.png' class ="cities-image" alt ="Image of heiryoglyphics" data-filter = "All"> <h2 data-filter = "All">All</h2></a></li>
+      <li data-filter = "Cairo"><a href = "#" data-filter = "Cairo"> <img src='images/Cairo.png' class ="cities-image" alt ="Image of Cairo" data-filter = "Cairo"> <h2 data-filter = "Cairo">Cairo</h2></a></li>
+      <li data-filter = "Alexandria"><a href = "#" data-filter = "Alexandria"><img src ='images/Alexandria.png' class ="cities-image" alt ="Image of Alexandria" data-filter = "Alexandria"><h2 data-filter = "Alexandria">Alexandria</h2></a></li>
+      <li data-filter = "Luxor"><a href = "#" data-filter = "Luxor"><img src ='images/Luxor.png' class ="cities-image" alt = "Image of Luxor" data-filter = "Luxor"><h2 data-filter = "Luxor">Luxor</h2></a></li>
+      <li data-filter = "Faiyum"><a href = "#" data-filter = "Faiyum"><img src ='images/Faiyum.png' class ="cities-image" alt = "Image of Faiyum" data-filter = "Faiyum"><h2 data-filter = "Faiyum">Faiyum</h2></a></li>
+    </ul>
+  </div>
+  <div class ="category-list">
+    <dl class = "culture-sites-list">
+      <dt data-filter="Cairo"><p class = 'category-list_h1'>The Great Pyramids Of Giza</p><a href = "culture_site.html?id=0" class ="category-list-ticket-button">Book Tickets</a></dt>
+      <dd data-filter="Cairo"><img src='images/Pyramids.jpg' class ="culture-site-image" alt ="Pyramids of giza"><p>Standing proudly on the Giza Plateau in Egypt, the Great Pyramids of Giza are some of the most iconic and enduring monuments ever built. These colossal structures, estimated to be over 4,500 years old, were constructed as tombs for Pharaohs Khufu (Cheops), Khafre (Chephren), and Menkaure (Mykerinus) during the 4th dynasty of the Old Kingdom.</p></dd>
+      <dt data-filter="Cairo"><p class = 'category-list_h1'>Baron Empain Palace</p><a href = "culture_site.html?id=1" class ="category-list-ticket-button">Book Tickets</a></dt>
+      <dd data-filter="Cairo"><img src='images/BaronEmpain.jpg' class ="culture-site-image" alt ="Baron Empain Palace"><p>Rising from the sands like a mirage, the Baron Empain Palace, also known as Le Palais Hindou (The Hindu Palace), is a captivating landmark in Heliopolis, a suburb northeast of Cairo, Egypt.  This architectural marvel, built in the early 20th century, stands as a testament to a bygone era of eccentricity and grandeur.</p></dd>
+      <dt data-filter="Cairo"><p class = 'category-list_h1'>Salah Al Din Al Ayoubi Citadel</p><a href = "culture_site.html?id=2" class ="category-list-ticket-button">Book Tickets</a></dt>
+      <dd data-filter="Cairo"><img src='images/CairoCitadel.jpg' class ="culture-site-image" alt ="Salah Al Din Al Ayoubi Citadel"><p>Soaring above the vibrant city of Cairo, the Citadel of Salah al-Din al-Ayyubi (Saladin) stands as a majestic testament to a bygone era. Built in the late 12th century by the legendary Muslim leader, this imposing fortress has witnessed centuries of power struggles, cultural exchange, and architectural brilliance.</p></dd>
+      <dt data-filter="Alexandria"><p class = 'category-list_h1'>Alexandria Bibliotheca</p><a href = "culture_site.html?id=3" class ="category-list-ticket-button">Book Tickets</a></dt>
+      <dd data-filter="Alexandria"><img src='images/LibraryAlexandria.jpg' class ="culture-site-image" alt ="Alexandria Bibliotheca"><p>Standing proudly on the shores of the Mediterranean Sea in Alexandria, Egypt, the Bibliotheca Alexandria serves as a 21st-century successor to the legendary Library of Alexandria. Opened in 2002, it embodies the spirit of its ancient counterpart, aiming to be a universal library and a center for learning in the modern world.</p></dd>
+      <dt data-filter="Alexandria"><p class = 'category-list_h1'>Qaitbay Citadel</p><a href = "culture_site.html?id=4" class ="category-list-ticket-button">Book Tickets</a></dt>
+      <dd data-filter="Alexandria"><img src='images/Qaitbay.jpg' class ="culture-site-image" alt ="Qaitbay Castle"><p>Qaitbay Citadel, also known as Qaitbay Fort, is a majestic 15th-century defensive fortress situated on the eastern tip of the Pharos Island in Alexandria, Egypt. It proudly stands guard at the mouth of the Eastern Harbour, a testament to the city's rich history and strategic importance.</p></dd>
+      <dt data-filter="Alexandria"><p class = 'category-list_h1'>Royal Jewellery Museum</p><a href = "culture_site.html?id=5" class ="category-list-ticket-button">Book Tickets</a></dt>
+      <dd data-filter="Alexandria"><img src='images/Alexmuseum.jpg' class ="culture-site-image" alt ="Royal Jewellery Museum,Alexandria"><p>Step back in time and enter a world of glittering opulence at the Royal Jewelry Museum in Alexandria, Egypt. Housed within the former palace of Princess Fatma Al-Zahra, the museum transcends the boundaries of a typical exhibition space. Imagine yourself strolling through elegant halls, their ceilings adorned with gilded artistry, each room a treasure trove waiting to be unveiled.</p></dd>
+      <dt data-filter="Faiyum"><p class = 'category-list_h1'>Temple of the Oracle</p><a href = "culture_site.html?id=6" class ="category-list-ticket-button">Book Tickets</a></dt>
+      <dd data-filter="Faiyum"><img src='images/Oracle.jpg' class ="culture-site-image" alt ="Oracle"><p>In the heart of the Fayoum Oasis, bathed in the golden glow of the desert sun, stands the Temple of the Oracle, a majestic testament to the mysteries of the ancient world. Atop a rugged rock formation, the temple's weathered stones whisper tales of Amun, the powerful sun god, and the pronouncements delivered by his revered oracle.</p></dd>
+      <dt data-filter="Luxor"><p class = 'category-list_h1'>Luxor Temple</p><a href = "culture_site.html?id=7" class ="category-list-ticket-button">Book Tickets</a></dt>
+      <dd data-filter="Luxor"><img src='images/Luxortemple.jpg' class ="culture-site-image" alt ="Luxor Temple"><p>Luxor Temple, also known as the "Southern Sanctuary," rises majestically on the east bank of the Nile River, casting a long shadow over the modern city of Luxor (ancient Thebes). This magnificent structure, constructed over centuries by pharaohs like Ramses II and Amenhotep III, stands as a powerful testament to the grandeur and devotion of the New Kingdom era.</p></dd>
+    </dl>
+  </div>
+  <footer>
+    <p>Copyright © 2024 I-Travel™. All Rights Reserved.<br>
+    <a href="mailto:support@I-Travel.com">support@I-Travel.com</a></p>
+  </footer>
+
+</body>
+</html>
